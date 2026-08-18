@@ -6,7 +6,6 @@ coverage/
 .git/
 tests/
 vitest.config.ts
-tsconfig*.json
 *.tsbuildinfo
 *.log
 .env
