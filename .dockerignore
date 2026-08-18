@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.vite/
+.tmp/
+.git/
+tests/
+vitest.config.ts
+tsconfig*.json
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
